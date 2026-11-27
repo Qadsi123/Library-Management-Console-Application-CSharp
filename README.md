@@ -11,14 +11,6 @@ Interactive Console UI:Menu-driven command-line interface for smooth navigation 
 
 📂 Project Structure
 
-Show Code
-
-Hide Code
-
-Download diagram SVG
-
-ASCII
-
 Library-Management-Console-Application-CSharp/
 ├── Book.cs                     # Data model representing a book entity
 ├── ILibraryService.cs          # Interface defining core library operations
