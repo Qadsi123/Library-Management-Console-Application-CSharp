@@ -49,6 +49,5 @@ bash
 
 dotnet run
 
-Copy code text to clipboard.
 
 *(Alternatively, open the .csproj file in **Visual Studio** and press F5 to run).*
